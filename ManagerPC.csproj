@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>ManagerPC</AssemblyName>
+    <RootNamespace>ManagerPC</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>ManagerPC</Authors>
+    <Description>Ứng dụng gọn nhẹ kiểm soát và dọn dẹp file rác, tệp tạm, bản cập nhật Windows cũ và phân tích file lâu không dùng.</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\app-icon.ico</ApplicationIcon>
+    <StartupObject>ManagerPC.App</StartupObject>
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests\**</DefaultItemExcludes>
+    <TieredCompilation>true</TieredCompilation>
+    <TieredQuickJit>true</TieredQuickJit>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\logo.png" />
+    <Resource Include="Assets\app-icon.ico" />
+  </ItemGroup>
+
+</Project>
